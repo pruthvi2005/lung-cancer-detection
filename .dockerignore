@@ -1,0 +1,41 @@
+# VCS and metadata
+.git
+.github
+.gitattributes
+.gitignore
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+
+# Virtual environments
+.env
+.venv
+venv/
+lung_cancer_env/
+streamlit_env/
+
+# OS files
+*.DS_Store
+Thumbs.db
+
+# Large/model artifacts (download at runtime)
+*.h5
+*.hdf5
+*.onnx
+*.pt
+*.pth
+*.ckpt
+
+# Local scripts
+run_app.bat
+start_app.bat
+
+# Other
+slugignore
+runtime.txt
+netlify.toml
+Procfile
